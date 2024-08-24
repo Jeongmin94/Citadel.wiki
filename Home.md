@@ -1,1 +1,1 @@
-Welcome to the Citadel wiki!
+Welcome to the `Citadel wiki`!
